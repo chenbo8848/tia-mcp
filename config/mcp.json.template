@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "tia-portal": {
+      "command": "<INSTALL_DIR>\\runtime\\v21\\TiaMcpServer.exe",
+      "args": ["--tia-major-version", "21"],
+      "disabled": false,
+      "autoApprove": ["Bootstrap", "FindTools", "GetToolUsage", "GetState", "GetProjectTree"]
+    }
+  },
+  "_comment": "V20/V21: runtime\\v20|v21 + [\"--tia-major-version\",\"20|21\"]。V14 SP1~V19: runtime\\v14sp1|v15.1|v16|v17|v18|v19 + [\"--release-key\",\"14sp1|15.1|16|17|18|19\"]。<INSTALL_DIR> 换成解压目录，或运行 config\\Install-TiaMcp.ps1 自动生成。部分客户端不认 _comment 字段，使用前删掉。"
+}

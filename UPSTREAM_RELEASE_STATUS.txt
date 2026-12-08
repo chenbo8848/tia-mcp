@@ -1,0 +1,10 @@
+Complete delivery: 3.3.0; engine FileVersion 3.3.0.0.
+Release keys: 14sp1, 15.1, 16, 17, 18, 19, 20, 21.
+Engine build validation date: 2026-10-04T22:24:03.5916355+00:00; unchanged inputs verified by hashes.
+Configurator isolated tests passed: 197; see manifest/configurator-build.json.
+Source commit: 889a2bd836c8f8f77506dcf885bdca20438bcd73
+Open TiaMcpConfigurator.exe for the unified engineering and MCP desktop; keep the complete bundle together.
+Install matching TIA/Openness and the documented .NET runtimes separately.
+Preserve existing connection configuration and secret. No user secret is bundled.
+Local validation results: manifest/release-build.json. Real-project acceptance remains separate.
+Migration gaps and acceptance procedure: docs/guides/hmi/read-only-migration.md.
